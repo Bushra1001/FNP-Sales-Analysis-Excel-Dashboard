@@ -1,6 +1,5 @@
-# FNP-Sales-Analysis-Excel-Dashboard
-Interactive Excel dashboard analyzing FNP sales, customer behavior, product performance, and order trends using real-world business data.
 🌸 FNP Sales Analysis & Interactive Excel Dashboard
+
 📌 Project Overview
 
 This project presents an end-to-end sales analysis of the FNP (Ferns N Petals) dataset using Microsoft Excel. The objective was to uncover business insights by analyzing customer behavior, product performance, sales trends, and order patterns through an interactive dashboard.
